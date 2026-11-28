@@ -1,0 +1,5 @@
+# Extra packages for the hosted deployment (Postgres + gunicorn).
+-r requirements.txt
+gunicorn>=22
+psycopg2-binary>=2.9
+dj-database-url>=2.2
